@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+.DS_Store
+.idea/
+.vscode/
+
+# Outputs from runs — keep the inputs, not the generated placements
+out_*/
+*.ses
+*.log
+fr.log
+freerouting.log
